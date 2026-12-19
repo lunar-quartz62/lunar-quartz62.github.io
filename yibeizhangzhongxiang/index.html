@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>掌中香_糙汉h喝杯奶茶_手作奶茶与掌中香</title>
+<meta name="description" content="掌中香品牌官网，专注手作奶茶与掌中香系列。糙汉h喝杯奶茶活动与门店体验，了解选材工艺、口味搭配与加盟合作，一杯值得回味的掌中香。">
+<meta name="keywords" content="掌中香,糙汉h,喝杯奶茶,手作奶茶,掌中香奶茶">
+<link rel="canonical" href="https://www.zhangzhongxiang.example/">
+<meta property="og:title" content="掌中香_糙汉h喝杯奶茶_手作奶茶与掌中香">
+<meta property="og:description" content="掌中香手作奶茶品牌官网，糙汉h喝杯奶茶主题活动，选材工艺、门店体验与合作方式一站了解。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "掌中香",
+  "alternateName": "掌中香手作奶茶",
+  "description": "掌中香为手作奶茶品牌，主张一杯掌中香、一段松弛时光，围绕糙汉h喝杯奶茶等系列打造城市茶饮体验。",
+  "url": "https://www.zhangzhongxiang.example/",
+  "logo": "https://www.zhangzhongxiang.example/logo.png",
+  "foundingDate": "2018",
+  "slogan": "一杯掌中香，喝杯奶茶慢慢说",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.zhangzhongxiang.example/weibo",
+    "https://www.zhangzhongxiang.example/douyin"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f62;
+  --brand-deep:#12463d;
+  --brand-light:#e6f3f0;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#1c2a28;
+  --gray:#5d6c69;
+  --line:#dbe6e3;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(18,70,61,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font-family:inherit;cursor:pointer;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.95rem;font-weight:700;
+}
+.logo small{font-size:.7rem;font-weight:500;color:var(--gray);letter-spacing:.02em;}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--brand-deep);
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink);transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);outline:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-light) 0%,#f4fbf9 55%,var(--accent-soft) 100%);
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);
+  line-height:1.25;margin:.4rem 0 1rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.hero .eyebrow{
+  display:inline-block;background:#fff;color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .85rem;font-size:.82rem;letter-spacing:.08em;
+}
+.hero p.lead{font-size:1.02rem;color:var(--gray);max-width:36rem;margin-bottom:1.5rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn:focus-visible{outline:3px solid rgba(31,111,98,.35);outline-offset:2px;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;}
+.hero-badge{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.85rem;color:var(--gray);max-width:60%;
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.02rem;}
+
+/* section base */
+section{padding:3.3rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);
+  margin:.35rem 0 .6rem;line-height:1.3;
+}
+.section-head p{color:var(--gray);margin:0;}
+.kicker{
+  font-size:.8rem;letter-spacing:.14em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;
+}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd9d3;}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--gray);font-size:.94rem;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.12rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#a35d16;font-weight:600;
+}
+.tag-green{background:var(--brand-light);color:var(--brand-deep);}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.35rem,2.5vw,1.9rem);color:var(--brand-deep);margin:.4rem 0 .8rem;}
+.split p{color:var(--gray);}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.feature-list li{display:flex;gap:.55rem;align-items:flex-start;font-size:.95rem;color:var(--ink);}
+.feature-list li::before{
+  content:"●";color:var(--accent);font-size:.6rem;margin-top:.55rem;
+}
+
+/* filter/search bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;color:var(--gray);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.86rem;color:var(--gray);margin-bottom:1rem;}
+.empty-state{
+  padding:2rem;text-align:center;color:var(--gray);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* menu cards */
+.drink{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.drink:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.drink img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.drink-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;}
+.drink-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep);}
+.drink-body p{margin:0;font-size:.9rem;color:var(--gray);}
+.price{color:var(--accent);font-weight:700;font-size:.95rem;}
+
+/* story timeline */
+.timeline{position:relative;margin-top:1.5rem;padding-left:1.4rem;border-left:2px solid var(--line);display:grid;gap:1.4rem;}
+.timeline-item{position:relative;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.85rem;top:.35rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-deep);}
+.timeline-item span{font-size:.82rem;color:var(--accent);font-weight:600;}
+.timeline-item p{margin:.35rem 0 0;color:var(--gray);font-size:.94rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--gray);font-size:.93rem;}
+
+/* interactions */
+.reaction-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.8rem;}
+.react-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;color:var(--gray);
+  transition:all .2s;
+}
+.react-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.react-btn.liked{background:#fdecec;border-color:#f0b2b2;color:#c0392b;}
+.react-btn.saved{background:var(--accent-soft);border-color:#f0c79a;color:#a35d16;}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--brand-deep);color:#eaf5f2;border-radius:20px;padding:2rem 1.4rem;
+}
+.stat{text-align:center;}
+.stat strong{display:block;font-size:1.7rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.85rem;color:#b8d8d2;}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-deep) 100%);
+  color:#eaf5f2;border-radius:22px;padding:2.4rem 1.8rem;text-align:center;
+}
+.cta h2{color:#fff;margin:.3rem 0 .7rem;font-size:clamp(1.4rem,2.6vw,2rem);}
+.cta p{max-width:42rem;margin:0 auto 1.4rem;color:#cfe6e1;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta .btn-primary:hover{background:var(--accent-soft);}
+
+/* footer */
+.site-footer{background:#12211f;color:#a9bdb9;padding:3rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#a9bdb9;}
+.site-footer a:hover{color:#fff;}
+.footer-brand{font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.5rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,26,23,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .8rem;color:var(--brand-deep);}
+.modal p{color:var(--gray);font-size:.93rem;}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.3rem;font-size:.9rem;
+}
+.modal-close:hover{background:var(--brand-deep);}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:none;
+  box-shadow:var(--shadow);z-index:60;transition:background .2s,transform .2s;
+}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.to-top.show{display:block;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-badge{position:static;max-width:none;margin-top:.9rem;}
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;box-shadow:0 12px 24px rgba(18,70,61,.10);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px;}
+  .header-inner{position:relative;}
+}
+@media (max-width:560px){
+  section{padding:2.4rem 0;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;padding:1.5rem 1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="掌中香首页">
+      <span class="logo-mark">香</span>
+      <span>掌中香<br><small>手作奶茶 · 城市茶饮</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#series">招牌系列</a></li>
+        <li><a href="#craft">选材工艺</a></li>
+        <li><a href="#event">糙汉h活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">合作加盟</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">掌中香 · 手作奶茶品牌官网</span>
+        <h1 id="hero-title">一杯掌中香，喝杯奶茶也能慢下来</h1>
+        <p class="lead">掌中香专注手作奶茶与现萃茶底，用稳定选材、克制甜度与透明工艺，把每一杯奶茶做成可以握在掌心的日常仪式。糙汉h喝杯奶茶系列，让忙碌的人在十五分钟里重新找回自己的节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">查看招牌系列</a>
+          <a class="btn btn-ghost" href="#event">了解糙汉h活动</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1000&q=70" alt="掌中香手作奶茶杯与现萃茶底，桌面暖光下的奶茶特写" width="1000" height="750" loading="eager">
+        <p class="hero-badge"><strong>今日推荐</strong>掌中香原叶鲜奶茶 · 少糖去冰</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY -->
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="brand-title">掌中香是什么：把奶茶做得更清楚一点</h2>
+        <p>掌中香从一间街角小店起步，坚持把茶底、奶源、糖量与制作流程写清楚、讲明白。我们相信，喝杯奶茶不该是一次含混的消费，而应该是一次能被记住的味觉体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag tag-green">品牌主张</span>
+          <h3>掌中有香，心里有数</h3>
+          <p>掌中香主张“看得见的用料、尝得出的层次”。从原叶茶到乳品基底，每一款产品都公开主要原料与甜度区间，让顾客在点单时无需反复猜测。</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">产品理念</span>
+          <h3>少一点甜，多一点茶</h3>
+          <p>我们默认推荐少糖配方，让茶香先被喝到。掌中香的研发团队反复测试萃取时间与温度，力求奶茶入口顺滑、回甘清楚，喝完不腻。</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">体验理念</span>
+          <h3>十五分钟的松弛</h3>
+          <p>糙汉h喝杯奶茶系列由此而来：不赶时间、不追热闹，坐下来把一杯掌中香喝完。门店留出足够座位与安静角落，让喝杯奶茶成为真正的休息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES with filter/search -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Signature Menu</span>
+        <h2 id="series-title">掌中香招牌系列：从原叶鲜奶茶到糙汉h特调</h2>
+        <p>下面是可以按名称或标签快速筛选的掌中香常规系列。输入关键词或点击标签，页面会即时给出结果，方便你在门店点单前先做功课。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="menuSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索掌中香饮品</label>
+          <input id="menuSearch" type="search" placeholder="搜索：鲜奶茶 / 芋泥 / 糙汉h …" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="奶茶">奶茶</button>
+          <button class="chip" data-filter="纯茶">纯茶</button>
+          <button class="chip" data-filter="特调">糙汉h特调</button>
+          <button class="chip" data-filter="低糖">低糖</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 款掌中香系列，正在展示全部。</p>
+
+      <div class="grid grid-3" id="menuGrid">
+        <article class="drink" data-tags="奶茶 低糖" data-name="掌中香原叶鲜奶茶">
+          <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=70" alt="掌中香原叶鲜奶茶，奶盖与茶汤分层清晰" loading="lazy" width="800" height="500">
+          <div class="drink-body">
+            <span class="tag tag-green">奶茶</span>
+            <h3>掌中香原叶鲜奶茶</h3>
+            <p>锡兰与乌龙拼配茶底，现萃后与鲜牛乳融合，默认少糖，茶香在前、奶香收尾。</p>
+            <span class="price">¥16 起</span>
+          </div>
+        </article>
+
+        <article class="drink" data-tags="奶茶" data-name="掌中香厚芋泥牛乳茶">
+          <img src="https://images.unsplash.com/photo-1627998792088-f8016b438988?auto=format&fit=crop&w=800&q=70" alt="掌中香厚芋泥牛乳茶，芋泥挂壁与牛乳融合" loading="lazy" width="800" height="500">
+          <div class="drink-body">
+            <span class="tag tag-green">奶茶</span>
+            <h3>掌中香厚芋泥牛乳茶</h3>
+            <p>槟榔芋慢蒸捣制，颗粒感与绵密度并存，搭配清香乌龙，口感层次更饱满。</p>
+            <span class="price">¥18 起</span>
+          </div>
+        </article>
+
+        <article class="drink" data-tags="纯茶 低糖" data-name="掌中香冷萃茉莉绿">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="掌中香冷萃茉莉绿茶，透明杯中的清透茶汤" loading="lazy" width="800" height="500">
+          <div class="drink-body">
+            <span class="tag">纯茶</span>
+            <h3>掌中香冷萃茉莉绿</h3>
+            <p>低温冷萃八小时，茉莉花香清扬不涩，零奶零糖也足够耐喝，适合午后提神。</p>
+            <span class="price">¥12 起</span>
+          </div>
+        </article>
+
+        <article class="drink" data-tags="特调" data-name="糙汉h喝杯奶茶">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=70" alt="糙汉h喝杯奶茶系列特调，焦糖风味奶茶与冰饮" loading="lazy" width="800" height="500">
+          <div class="drink-body">
+            <span class="tag">糙汉h特调</span>
+            <h3>糙汉h喝杯奶茶</h3>
+            <p>炭焙铁观音打底，加入焦香黑糖与海盐奶盖，厚实不齁，是掌中香为埋头做事的人准备的一杯。</p>
+            <span class="price">¥19 起</span>
+          </div>
+        </article>
+
+        <article class="drink" data-tags="奶茶 低糖" data-name="掌中香焙茶燕麦拿铁">
+          <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=70" alt="掌中香焙茶燕麦拿铁，燕麦奶与焙茶融合的浅棕色饮品" loading="lazy" width="800" height="500">
+          <div class="drink-body">
+            <span class="tag tag-green">奶茶</span>
+            <h3>掌中香焙茶燕麦拿铁</h3>
+            <p>日式焙茶搭配燕麦奶，坚果香气突出，植物基配方更轻盈，适合乳糖不耐人群。</p>
+            <span class="price">¥18 起</span>
+          </div>
+        </article>
+
+        <article class="drink" data-tags="特调 低糖" data-name="掌中香青提乌龙气泡">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=800&q=70" alt="掌中香青提乌龙气泡，果肉与气泡感明显的清爽茶饮" loading="lazy" width="800" height="500">
+          <div class="drink-body">
+            <span class="tag">糙汉h特调</span>
+            <h3>掌中香青提乌龙气泡</h3>
+            <p>手捣青提果肉加乌龙茶汤，注入细腻气泡，酸甜清爽，是糙汉h喝杯奶茶系列的夏季款。</p>
+            <span class="price">¥17 起</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>没有找到匹配的掌中香饮品，换个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container split">
+      <div>
+        <span class="kicker">Craft &amp; Sourcing</span>
+        <h2 id="craft-title">掌中香的选材与工艺：把每一步都写进配方</h2>
+        <p>一杯好奶茶，靠的不是把味道堆满，而是把每一环做稳。掌中香从茶叶产地、乳品供应链到门店操作流程，建立了可追溯的品控标准，让每一杯掌中香在不同门店都保持一致。</p>
+        <ul class="feature-list">
+          <li>茶叶：原叶茶叶直采，按批次留存风味记录，不使用茶粉替代。</li>
+          <li>乳品：每日冷链配送，鲜牛乳与燕麦奶双基地底，标注清晰。</li>
+          <li>糖量：默认少糖，提供无糖／微糖／标准三档，甜度说明挂在柜台。</li>
+          <li>现萃：茶汤两小时一换，超时废弃，口感优先于出杯速度。</li>
+          <li>清洁：操作台每小时消毒，器具分区使用，减少串味。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=900&q=70" alt="掌中香门店后厨的现萃茶汤操作台，店员正在过滤茶汤" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENT -->
+  <section id="event" aria-labelledby="event-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Campaign</span>
+        <h2 id="event-title">糙汉h喝杯奶茶：一场关于慢下来的城市行动</h2>
+        <p>“糙汉h喝杯奶茶”是掌中香推出的长期主题活动。它不鼓励打卡式消费，而是邀请那些被工作推着走的人，抽出十五分钟，认认真真喝杯奶茶。活动期间，掌中香门店提供固定时段的现萃茶试饮、杯身留言卡与座位预留服务。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">活动一</span>
+          <h3>十五分钟静坐计划</h3>
+          <p>与店内堂食座位联动：点任一掌中香招牌奶茶，即可在指定角落静坐十五分钟。桌面提供留言卡，写下当天想放下的一件小事，掌中香会每月挑选部分卡片贴于门店墙面。</p>
+          <div class="reaction-bar">
+            <button class="react-btn like-btn" data-count="128"><span aria-hidden="true">👍</span> <span class="like-num">128</span> 赞</button>
+            <button class="react-btn save-btn"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            <button class="react-btn share-btn" data-share="糙汉h喝杯奶茶·十五分钟静坐计划"><span aria-hidden="true">↗</span> 分享</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">活动二</span>
+          <h3>掌中香杯身共创</h3>
+          <p>每周推出限量杯身，印上来自顾客的真实短句。你可以在门店写下“喝杯奶茶要慢慢来”之类的句子，入选后整季沿用。掌中香希望这些短句成为城市里愿意停一停的人之间的暗号。</p>
+          <div class="reaction-bar">
+            <button class="react-btn like-btn" data-count="86"><span aria-hidden="true">👍</span> <span class="like-num">86</span> 赞</button>
+            <button class="react-btn save-btn"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+            <button class="react-btn share-btn" data-share="掌中香杯身共创"><span aria-hidden="true">↗</span> 分享</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>2026 年 12 月</span>
+          <h3>冬季热饮季启动</h3>
+          <p>掌中香上线炭焙乌龙与黑糖姜奶两款热饮，配合糙汉h喝杯奶茶主题活动，门店延长晚间营业至 22:30。</p>
+        </div>
+        <div class="timeline-item">
+          <span>2026 年 10 月</span>
+          <h3>冷萃茉莉绿上市</h3>
+          <p>新推低温冷萃工艺，零奶零糖版本上线，成为掌中香最受欢迎的纯茶单品之一。</p>
+        </div>
+        <div class="timeline-item">
+          <span>2026 年 8 月</span>
+          <h3>杯身共创第一期</h3>
+          <p>收到超过 1200 条顾客短句，最终选出的 30 条印上杯身，分布在全国门店。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="掌中香品牌数据">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><strong>126</strong><span>全国门店</span></div>
+        <div class="stat"><strong>4.8</strong><span>门店平均评分</span></div>
+        <div class="stat"><strong>200+</strong><span>日茶汤现萃批次</span></div>
+        <div class="stat"><strong>15min</strong><span>建议慢饮时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于掌中香的常见问答</h2>
+        <p>点击问题即可展开查看回答。如果你关心的是加盟或门店合作，可直接跳转到下方合作板块。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">掌中香的奶茶默认甜度是几分甜？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>掌中香默认采用少糖配方，大致相当于三四分甜，力求先喝到茶香。点单时可选择无糖、微糖、少糖与标准四档，柜台同时提供甜度说明卡，方便第一次到店的顾客参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">糙汉h喝杯奶茶系列与普通奶茶有什么不同？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>该系列更强调厚实茶底与焙火香气，配方中减少额外甜味来源，依靠茶汤本身的层次感支撑风味。视觉与口感都偏沉稳，适合在忙碌之后慢慢喝，而不是匆忙畅饮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">掌中香是否提供不额外加糖的选择？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>提供。纯茶系列与部分鲜奶茶支持无糖配方，掌中香冷萃茉莉绿、炭焙乌龙等均可做到零糖出品，门店会在杯贴标注具体甜度，方便核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约门店座位或参与活动？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>在掌中香微信公众号或各门店小程序中可查看当天座位与活动时段。十五分钟静坐计划无需预约，到店点单后与店员说明即可，部分门店在高峰时段设有专门时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">掌中香门店是否支持外带与团单？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>支持外带，并提供企业团单与会议茶歇服务。十杯以上可提前一天在合作板块提交需求，掌中香会安排专人对接，按约定时间送达。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <span class="kicker" style="color:#ffd9a8;">Partnership</span>
+        <h2 id="join-title">与掌中香一起，把一杯奶茶做好</h2>
+        <p>掌中香面向城市街区开放合作加盟与团单合作。我们更看重的是门店能否稳定出杯、能否留得住回头客，而不是开得有多快。如果你也认同“喝杯奶茶要慢慢来”的理念，欢迎留下联系方式。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="joinBtn">提交合作意向</button>
+          <button class="btn btn-ghost" id="copyBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5);">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / INSIGHT -->
+  <section aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="news-title">掌中香手记：关于奶茶的一些观察</h2>
+        <p>品牌团队定期记录原料批次、门店观察与顾客反馈，这些内容也构成了掌中香持续打磨配方的依据。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag tag-green">原料笔记</span>
+          <h3>一杯鲜奶茶的茶汤窗口期</h3>
+          <p>茶汤在萃取后的两小时内风味最稳定，超过时间会明显转涩。掌中香因此设置两小时废弃线，宁可牺牲出杯效率，也不让顾客喝到发涩的掌中香奶茶。</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">门店观察</span>
+          <h3>为什么我们默认少糖</h3>
+          <p>在连续三个月的顾客回访中，选择少糖的比例持续上升。掌中香随之调整默认档位，并在柜台公开甜度对照，让第一次点单的人不必依赖经验猜测。</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">社群记录</span>
+          <h3>十五分钟之后，他们说了什么</h3>
+          <p>参与静坐计划的顾客留下许多短句，最常被写下的词是“慢一点”。掌中香把这些反馈整理成册，放到门店阅读角，成为下一季杯身文案的素材来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">掌中香</div>
+        <p style="font-size:.9rem;margin:0;">掌中香手作奶茶，坚持原叶现萃、冷链乳品与少糖配方，用一杯掌中香陪你把节奏放慢。糙汉h喝杯奶茶系列活动长期开放，欢迎到店体验。</p>
+      </div>
+      <div>
+        <h4>品牌内容</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#series">招牌系列</a></li>
+          <li><a href="#craft">选材工艺</a></li>
+          <li><a href="#event">糙汉h活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">合作加盟</a></li>
+          <li><a href="#series">门店点单指引</a></li>
+          <li><a href="#event">团单与茶歇</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@zhangzhongxiang.example</li>
+          <li>服务时间：09:00 - 21:00</li>
+          <li>门店营业：10:00 - 22:30</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 掌中香手作奶茶 版权所有</span>
+      <span>掌中香 · 喝杯奶茶，慢慢来</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <span class="kicker">Join Us</span>
+    <h3 id="modalTitle">提交掌中香合作意向</h3>
+    <p>请将城市、意向门店位置、预计开业时间发送至 hello@zhangzhongxiang.example，或直接拨打合作热线。掌中香品牌团队会在三个工作日内回复，并提供门店模型与选址评估参考。</p>
+    <p>如你是企业客户，需要在会议或活动中提供掌中香茶歇，也可在邮件中注明人数与时间，我们会给出对应方案。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      if(window.innerWidth <= 820 && mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          var id = e.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 菜单搜索 + 标签筛选 */
+  var searchInput = document.getElementById('menuSearch');
+  var chips = document.querySelectorAll('.chip');
+  var drinks = document.querySelectorAll('#menuGrid .drink');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    drinks.forEach(function(d){
+      var name = d.getAttribute('data-name').toLowerCase();
+      var tags = d.getAttribute('data-tags');
+      var matchKw = !kw || name.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var show = matchKw && matchTag;
+      d.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    resultNote.textContent = '共 6 款掌中香系列，当前显示 ' + visible + ' 款。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var num = btn.querySelector('.like-num');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，谢谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var text = btn.querySelector('.save-text');
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      text.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 分享 / 复制 */
+  function showToast(msg){
+    var toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-share') || '掌中香';
+      if(navigator.share){
+        navigator.share({title: title, text: '掌中香手作奶茶', url: location.href}).catch(function(){});
+      } else {
+        showToast('分享链接已准备好，可手动复制地址栏');
+      }
+    });
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 合作意向弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var joinBtn = document.getElementById('joinBtn');
+  var modalClose = document.getElementById('modalClose');
+  joinBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
